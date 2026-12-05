@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 weixing
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-----------------------------------------------------------------------------
+
+关于本许可的适用范围 / Scope note
+
+本 MIT 许可覆盖本仓库中的**原创代码**（灯效核心、两个平台的驱动与主程序等）。
+
+以下第三方文件保留其各自的原始许可，不受本 MIT 许可影响：
+
+  * stm32f103/Drivers/
+        STMicroelectronics STM32F1xx HAL Driver 与 CMSIS
+        （HAL: BSD-3-Clause，CMSIS: Apache-2.0）
+
+  * stm32f103/Core/ 中由 STM32CubeMX 生成的文件
+        Copyright (c) STMicroelectronics，见各文件头部声明
+
+  * stc8g1k08/STC8H.h
+        STC（南通国芯微电子）官方寄存器头文件
+
+灯效 API 的命名风格（Wheel / colorWipe / theaterChase）参考自
+Adafruit NeoPixel 库（LGPL-2.1），仅作风格借鉴，本仓库未包含其源代码。
