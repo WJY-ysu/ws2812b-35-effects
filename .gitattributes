@@ -1,0 +1,12 @@
+# 固件产物按二进制存储，禁止换行转换（保证字节完全一致）
+*.hex -text
+*.bin -text
+*.uf2 -text
+
+# 源码与文档按文本处理
+* text=auto
+*.c    text
+*.h    text
+*.s    text
+*.md   text
+*.bat  text
